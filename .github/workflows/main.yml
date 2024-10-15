@@ -1,4 +1,4 @@
-namee: Python Demo 
+name: Python Demo 
 
 on: 
  push:
