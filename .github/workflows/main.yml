@@ -1,0 +1,19 @@
+name: Python Demo 
+
+on: 
+ push:
+    branches: main 
+
+jobs:
+  build: 
+    runs-on: ubuntu-latest 
+
+    steps: 
+      - uses: actions/checkout@v3 
+      - name: Create Python Environment 
+        uses: actions/python@v4 
+        with: 
+            python-version: 3.11
+
+      - name: Print Statement 
+        run:  echo " Hello, World, I have arrived ! " 
