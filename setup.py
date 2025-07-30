@@ -10,6 +10,7 @@ setup(
     description='demo python CLI tool to list block devices',
     packages=find_packages(),
     author='Alfredo Deza',
+    tester='Miko',
     entry_points="""
     [console_scripts]
     blkpy=blkpy.main:main
